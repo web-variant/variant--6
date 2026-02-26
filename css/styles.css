@@ -1,0 +1,703 @@
+:root {
+	--font-family: 'Titillium Web', sans-serif;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	background-color: #fff;
+	font-family: var(--font-family);
+	color: var(--color-dark);
+	font-size: 16px;
+	line-height: 1.3;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+li {
+	list-style: none;
+}
+
+.container {
+	max-width: 1170px;
+	margin: 0 auto;
+}
+.center {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+}
+
+.button:hover {
+	color: #000;
+	background-color: #b933e4;
+}
+.top__header {
+	padding-block: 25px 25px;
+	background-color: #282c3f;
+}
+
+.top__header-box {
+	display: flex;
+	justify-content: space-between;
+	color: #fff;
+}
+.top__header-box-left {
+	display: flex;
+	gap: 32px;
+}
+.top__header-contact {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.top__header-box-right {
+	display: flex;
+	gap: 32px;
+}
+
+.top__contact-login {
+	text-transform: uppercase;
+}
+
+.buttom__header {
+	padding-block: 50px;
+	background-color: #fff;
+}
+
+.buttom__header-inner {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.header__menu-items {
+	display: flex;
+	justify-content: space-between;
+	gap: 45px;
+}
+
+.header__menu-link {
+	text-transform: uppercase;
+}
+.buttom__header-actions {
+	display: flex;
+}
+.search-bar {
+	position: relative;
+	width: 40px;
+	height: 40px;
+	transition: width 0.4s ease-in-out, background 0.3s ease-in-out;
+	display: flex;
+	align-items: center;
+	border-radius: 50px;
+	background: #36cedb;
+	overflow: hidden;
+	border: 1px solid #dedede;
+	right: 20px;
+}
+
+.search-bar:focus-within {
+	width: 200px;
+	background: #dedede;
+}
+
+.search-input {
+	flex-grow: 1;
+	width: 100%;
+	padding: 10px;
+	border: none;
+	outline: none;
+	background: transparent;
+	opacity: 0;
+	transition: opacity 0.3s ease-in-out;
+}
+
+.search-bar:focus-within .search-input {
+	opacity: 1;
+}
+.search-bar:focus-within .search-button img {
+	margin-left: 150px;
+}
+
+.search-button {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 40px;
+	height: 40px;
+	background: transparent;
+	border: none;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	transform: translate(-50%, -50%);
+	z-index: 10;
+	flex-shrink: 0;
+}
+
+.search-button img {
+	width: 20px;
+	height: 20px;
+}
+
+.cart-button {
+	border-radius: 30px;
+	background-color: #f5f5f5;
+	padding: 10px 15px;
+	border: 1px solid #dedede;
+}
+
+.cart-button a {
+	display: flex;
+	align-items: flex-end;
+	gap: 5px;
+}
+
+.banner {
+	padding-block: 130px 100px;
+	background-image: url(../images/img/ellipse.png);
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+.swiper-slide__inner {
+	display: flex;
+	gap: 180px;
+	align-items: center;
+}
+
+.swiper-slide__title {
+	font-size: 57px;
+	color: #fff;
+	font-weight: normal;
+}
+.swiper-slide__subtitle {
+	font-size: 27px;
+	color: #fff;
+	margin-bottom: 40px;
+	font-weight: normal;
+}
+
+.button {
+	display: inline-block;
+	padding: 10px 0;
+	border: 2px solid #fff;
+	border-radius: 30px;
+	color: #fff;
+	margin-right: 25px;
+	margin-bottom: 27px;
+}
+.swiper-btn {
+	padding-inline: 35px;
+}
+.swiper-btn-mod {
+	padding-inline: 40px;
+}
+
+.swiper-text__subtitle {
+	color: #fff;
+	font-size: 17px;
+}
+.swiper-text__subtitle span {
+	text-transform: uppercase;
+}
+.swiper-pagination .swiper-pagination-bullet-active {
+	background-color: #46efff;
+	width: 35px;
+	height: 8px;
+	border-radius: 10px;
+}
+.swiper-pagination span {
+	background-color: #fff;
+	width: 35px;
+	height: 8px;
+	border-radius: 10px;
+	opacity: 1;
+}
+.banner-pagination {
+	bottom: 0;
+}
+
+.reviews {
+	margin-bottom: 50px;
+	padding-block: 40px;
+}
+
+/* Текст отзыва */
+.review-text {
+	font-size: 16px;
+	font-style: italic;
+	color: #333;
+	margin-bottom: 15px;
+}
+
+/* Разделительная линия */
+.divider {
+	width: 100%;
+	height: 2px;
+	background: #ddd;
+	margin-bottom: 15px;
+}
+
+/* Подвал с фото и звездами */
+.review-footer {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 100%;
+}
+
+/* Блок пользователя */
+.review-user {
+	display: flex;
+	align-items: center;
+}
+
+/* Фото пользователя */
+.user-photo {
+	width: 50px;
+	height: 50px;
+	border-radius: 50%;
+	margin-right: 10px;
+}
+
+/* Имя и роль */
+.user-info {
+	text-align: left;
+}
+
+.user-name {
+	font-weight: bold;
+	color: #333;
+}
+
+.user-role {
+	font-size: 14px;
+	color: #777;
+}
+
+/* Рейтинг */
+.review-rating {
+	font-size: 20px;
+	color: gold;
+}
+
+.number__inner-item:nth-child(even) .number__inner-item-content {
+	flex-direction: row-reverse;
+}
+.number__inner-item-content {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 220px;
+}
+
+.number__inner-title {
+	font-size: 58px;
+	color: #000;
+	font-weight: 700;
+	letter-spacing: 5px;
+	margin-bottom: 40px;
+}
+.number__inner-title span {
+	font-weight: normal;
+}
+.number__inner-text {
+	max-width: 630px;
+	font-size: 18px;
+	color: #000;
+	margin-bottom: 50px;
+}
+.number__inner-button {
+	border-radius: 30px;
+	background-color: #b933e4;
+	color: #ffff;
+	padding: 12px 40px;
+	text-transform: uppercase;
+}
+.number__inner-button:hover {
+	background-color: #dddddd;
+	color: #000;
+}
+
+/* Контейнер переключателя */
+.toggle-container {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 15px;
+	margin-bottom: 50px;
+	font-size: 18px;
+}
+
+/* Стиль переключателя */
+.toggle-switch {
+	position: relative;
+	display: inline-block;
+	width: 60px;
+	height: 30px;
+}
+
+.toggle-switch input {
+	opacity: 0;
+	width: 0;
+	height: 0;
+}
+
+/* Ползунок */
+.slider {
+	position: absolute;
+	cursor: pointer;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: blue;
+	transition: 0.4s;
+	border-radius: 30px;
+}
+
+.slider:before {
+	position: absolute;
+	content: '';
+	height: 24px;
+	width: 24px;
+	left: 3px;
+	bottom: 3px;
+	background-color: white;
+	transition: 0.4s;
+	border-radius: 50%;
+}
+
+/* Когда включен */
+input:checked + .slider {
+	background-color: red;
+}
+
+input:checked + .slider:before {
+	transform: translateX(30px);
+}
+
+/* Карточки товаров */
+.wating {
+	padding-block: 65px;
+	background-color: #f5f5f5;
+}
+
+.wating-title {
+	font-size: 50px;
+	font-weight: normal;
+	text-align: center;
+	margin-bottom: 15px;
+}
+.wating-title span {
+	font-weight: 600;
+}
+.wating-text {
+	font-size: 19px;
+	text-align: center;
+	text-transform: uppercase;
+	margin-bottom: 40px;
+}
+
+.products {
+	display: flex;
+	justify-content: center;
+	gap: 120px;
+	margin-bottom: 55px;
+}
+
+.product-card {
+	padding: 15px;
+	border-radius: 10px;
+	text-align: center;
+	/* width: 200px; */
+}
+
+.product-image {
+	width: 100%;
+	border-radius: 10px;
+	margin-bottom: 10px;
+	margin-bottom: 35px;
+}
+
+.product-title {
+	font-size: 18px;
+	font-weight: normal;
+	margin-bottom: 5px;
+}
+
+.product-price {
+	display: flex;
+	font-size: 16px;
+	margin-bottom: 10px;
+	justify-content: center;
+	flex-direction: column;
+}
+
+.old-price {
+	text-decoration: line-through;
+	color: red;
+}
+
+.new-price {
+	font-size: 33px;
+	font-weight: normal;
+	color: #000;
+}
+
+.buy-button {
+	background-color: transparent;
+	color: #46c6e8;
+	font-weight: 700;
+	border: none;
+	padding: 10px 15px;
+	border-radius: 5px;
+	cursor: pointer;
+	font-size: 16px;
+	display: inline-flex;
+	gap: 6px;
+}
+
+.cart-icon {
+	width: 20px;
+}
+
+.checkbox-green {
+	display: inline-block;
+	height: 48px; /* Сохраняем высоту для гармонии */
+	line-height: 48px;
+	margin-right: 10px;
+	position: relative;
+	vertical-align: middle;
+	font-size: 14px;
+	user-select: none;
+}
+.checkbox-green .checkbox-green-switch {
+	display: inline-block;
+	height: 50px;
+	width: 240px; /* Уменьшил ширину для более компактного и красивого вида */
+	box-sizing: border-box;
+	position: relative;
+	border-radius: 50px; /* Слегка увеличил радиус для эстетики */
+	background: #848484;
+	transition: background-color 0.3s cubic-bezier(0, 1, 0.5, 1);
+}
+.checkbox-green .checkbox-green-switch:before {
+	content: attr(data-label-on);
+	display: inline-block;
+	box-sizing: border-box;
+	width: 80px; /* Половинная ширина от 160px */
+	padding: 15px 20px; /* Уменьшил padding по бокам до 20px для компактности */
+	position: absolute;
+	top: 0;
+	left: 115px; /* Сдвинул в соответствии с новой шириной */
+	text-transform: uppercase;
+	text-align: center;
+	color: rgba(255, 255, 255, 0.5);
+	font-size: 18px;
+	line-height: 18px; /* Центровка текста */
+}
+.checkbox-green .checkbox-green-switch:after {
+	content: attr(data-label-off);
+	display: inline-block;
+	box-sizing: border-box;
+	width: 120px;
+	border-radius: 50px;
+	position: absolute;
+	top: 1px;
+	left: 1px;
+	z-index: 5;
+	text-transform: uppercase;
+	text-align: center;
+	background: white;
+	padding: 15px 20px; /* Уменьшил padding по бокам до 20px */
+	line-height: 18px;
+	font-size: 18px;
+	color: #777;
+	transition: transform 0.3s cubic-bezier(0, 1, 0.5, 1);
+}
+.checkbox-green input[type='checkbox'] {
+	display: block;
+	width: 0;
+	height: 0;
+	position: absolute;
+	z-index: -1;
+	opacity: 0;
+}
+.checkbox-green input[type='checkbox']:checked + .checkbox-green-switch {
+	background-color: #53c8f0;
+}
+.checkbox-green input[type='checkbox']:checked + .checkbox-green-switch:before {
+	content: attr(data-label-off);
+	left: 0;
+}
+.checkbox-green input[type='checkbox']:checked + .checkbox-green-switch:after {
+	content: attr(data-label-on);
+	color: #53c8f0;
+	transform: translate3d(
+		118px,
+		0,
+		0
+	); /* Сдвиг соответствует новой половинной ширине */
+}
+
+/* Hover */
+.checkbox-green
+	input[type='checkbox']:not(:disabled)
+	+ .checkbox-green-switch:hover {
+	cursor: pointer;
+}
+.checkbox-green
+	input[type='checkbox']:not(:disabled)
+	+ .checkbox-green-switch:hover:after {
+	box-shadow: 0 3px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* Disabled */
+.checkbox-green input[type='checkbox']:disabled + .checkbox-green-switch {
+	opacity: 0.6;
+	filter: grayscale(50%);
+}
+
+/* Focus */
+.checkbox-green.focused .checkbox-green-switch:after {
+	box-shadow: inset 0px 0px 4px #ff5623;
+}
+.wating__inner-bottom {
+	text-align: center;
+}
+.wating__inner-btn {
+	font-weight: 700;
+	color: #fff;
+	background-color: #282c3f;
+	padding: 15px 40px;
+	border-radius: 30px;
+}
+.wating__inner-btn:hover {
+	color: #fff;
+	background-color: #b933e4;
+}
+/*========Footer========*/
+.footer {
+	background-image: url(../images/img/footer-bg.png);
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: center;
+}
+
+.footer__top {
+	padding-block: 130px 70px;
+}
+.footer__top-inner {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.footer-top__item {
+	margin-bottom: 25px;
+	display: flex;
+}
+.footer-top__item img {
+	margin-right: 10px;
+}
+.footer-top__item-title {
+	font-size: 18px;
+	color: #fff;
+}
+
+.footer-top__social-item {
+	width: 50px;
+	aspect-ratio: 1;
+
+	border: 2px solid #fff;
+	border-radius: 50%;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	margin-right: 15px;
+}
+
+.footer-inner-title {
+	font-size: 56px;
+	color: #fff;
+	font-weight: 500;
+	margin-bottom: 20px;
+	text-align: center;
+}
+.footer-inner-text {
+	font-weight: 700;
+	font-size: 48px;
+	color: #f94bff;
+	margin-bottom: 40px;
+	text-align: center;
+}
+.footer-inner-btn {
+	border: 2px solid #fff;
+	border-radius: 30px;
+	padding: 17px 55px;
+	text-transform: uppercase;
+	color: #fff;
+	display: inline-block;
+	font-weight: 700;
+
+	align-items: center;
+	text-align: center;
+	margin-bottom: 16px;
+}
+.footer-inner-btn:hover {
+	background-color: #b933e4;
+}
+
+.footer-inner-subtitle {
+	color: #fff;
+}
+.footer-top__title {
+	color: #fff;
+	font-weight: 700;
+	font-size: 20px;
+}
+
+.footer-top__archive {
+	font-size: 18px;
+	line-height: 130%;
+	padding: 15px 0;
+	text-decoration: none;
+	display: block;
+	color: #fff;
+}
+.footer__bottom {
+	padding-block: 30px;
+	background-color: #3a124d;
+	color: #fff;
+}
+
+.footer__menu-items {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-bottom: 10px;
+}
+
+.footer__menu-link {
+	margin-right: 25px;
+}
+.footer__bottom-copyright {
+	text-align: center;
+}
+
+.footer-inner-button {
+	text-align: center;
+}
